@@ -98,7 +98,7 @@
 
     <!-- Dependency Plugins -->
     <!-- Internal dependencies -->
-    <dependency.jena>5.2.0</dependency.jena>
+    <dependency.jena>6.2.0</dependency.jena>
     <dependency.rocksdb>9.10.0</dependency.rocksdb>
 
     <!-- External dependencies -->
